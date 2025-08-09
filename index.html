@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="Play a free two-player Tic Tac Toe game online. Simple, fun, and perfect for friends.">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="tictactoe.css">
+    <link rel="icon" href="mylogo.png">
+    <title>Tic-Tac-Toe</title>
+</head>
+<body>
+    <!-- Player turn -->
+    <div class="player-container">
+        <p>Player 1 &nbsp; = &nbsp;x<span id="player1" class="show">&nbsp;<</span></p>
+        <p>Player 2 &nbsp; = &nbsp;<span style="color: blue;">o</span><span id="player2" class="hide">&nbsp;<</span></p>
+    </div>
+    <!-- Scoring -->
+    <div class="score-container">
+        <p id="scoreText">Score</p>
+        <p>P1 &nbsp; = &nbsp; <span id="score1">0</span></p>
+        <p>P2 &nbsp; = &nbsp; <span id="score2">0</span></p>
+        <p>Draw &nbsp; = &nbsp; <span id="draw">0</span></p>
+    </div>
+    <!-- main container -->
+    <div class="container">
+        <div class="icon">
+            <img onclick="reset()" id="reset" src="swap.png" alt="not available!" width="20px" height="20px" style="margin-inline: auto;">
+        </div>
+        <div class="board">
+            <button onclick="clicked(0)" style="border-style: solid; border-width: 0px 0px 3px 0px; border-color: whitesmoke;"></button>
+            <button onclick="clicked(1)" style="border-style: solid; border-width: 0px 3px 3px 3px; border-color: whitesmoke;"></button>
+            <button onclick="clicked(2)" style="border-style: solid; border-width: 0px 0px 3px 0px; border-color: whitesmoke;"></button>
+            <button onclick="clicked(3)" style="border-style: solid; border-width: 0px 0px 3px 0px; border-color: whitesmoke;"></button>
+            <button onclick="clicked(4)" style="border-style: solid; border-width: 0px 3px 3px 3px; border-color: whitesmoke;"></button>
+            <button onclick="clicked(5)" style="border-style: solid; border-width: 0px 0px 3px 0px; border-color: whitesmoke;"></button>
+            <button onclick="clicked(6)" style="border-style: solid; border-width: 0px 3px 0px 0px; border-color: whitesmoke;"></button>
+            <button onclick="clicked(7)" style="border-style: solid; border-width: 0px 0px 0px 0px; border-color: whitesmoke;"></button>
+            <button onclick="clicked(8)" style="border-style: solid; border-width: 0px 0px 0px 3px; border-color: whitesmoke;"></button>
+        </div>
+        <!-- this div is for popup -->
+        <div id="congrats"></div>
+    </div>
+    <script src="display.js"></script>
+    <script src="logic.js"></script>
+</body>
+</html>
+
+
+
